@@ -20,6 +20,7 @@ import {
 import { useState, useSyncExternalStore, type FormEvent } from "react";
 
 const emailAddress = "hello@absolutelegendlabs.com";
+const schedulingUrl = "https://calendar.app.google/xhmZiV9XzXqyaPYj6";
 const gaId = process.env.NEXT_PUBLIC_GA_ID;
 const consentKey = "all-analytics-consent";
 const navLinks = [
@@ -156,7 +157,7 @@ export default function Home() {
 
   return (
     <div id="top">
-      <div className="top-strip"><span>INDEPENDENT BY DESIGN</span><span>Made in Surrey. Built for the real world.</span><a href="#contact">Let&apos;s make something useful <ArrowUpRight size={13} /></a></div>
+      <div className="top-strip"><span>INDEPENDENT BY DESIGN</span><span>Websites for small businesses. Built in Surrey.</span><a href={schedulingUrl} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent("schedule_click", "website_chat")}>Book a Website Chat <ArrowUpRight size={13} /></a></div>
       <header className="site-header">
         <nav className="nav container" aria-label="Main navigation">
           <Wordmark />
